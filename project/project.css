@@ -1,0 +1,43 @@
+ 
+.main-container {
+    display: flex;
+    gap: 10px;
+}
+.productcontainer{
+    display: flex;
+    gap: 15px;
+    padding: 5px;
+}
+.pro-item {
+    width: 200px;
+    border: 1px solid gray;
+    border-radius: 8px;
+}
+.img-card{
+    width: 100%;
+    height: auto;
+
+}
+.cart-item{
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+.cart-content{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.img-cart{
+    border-radius: 50%;
+    width: 30%;
+
+}
+.count{
+    font-weight: bold;
+}
